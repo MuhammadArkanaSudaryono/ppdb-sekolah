@@ -211,4 +211,5 @@ class PendaftarController extends Controller
         return redirect()->back()->with('success', 'Data dihapus permanen.');
     }
 
+    
 }

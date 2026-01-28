@@ -5,6 +5,12 @@
 
     <h2 class="fw-bold mb-4">Dashboard Panitia</h2>
 
+    <nav id="navbar" class="navbar navbar-expand-lg navbar-custom">
+        <ul class="navbar-nav ms-auto gap-4 fw-semibold">
+            <li><a href="/logout" class="nav-link">Logout</a></li>
+        </ul>
+    </nav>
+
     <div class="row g-4">
 
         <div class="col-md-4">
